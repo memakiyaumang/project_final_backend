@@ -35,8 +35,8 @@ route.post(
 // Student + Faculty Get Courses
 route.get(
     "/api/get-courses",
-    authenticateToken,
-    authorizeRoles("student", "faculty"),
+    // authenticateToken,
+    // authorizeRoles("student", "faculty"),
     getCourses
 );
 
